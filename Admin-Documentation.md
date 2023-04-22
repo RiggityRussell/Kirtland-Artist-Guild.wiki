@@ -2,6 +2,8 @@
 ## Accessing Website
 Opening a web browser of your choice enter KirtlandArtistGuild.com to navigate to the website.
 
+
+
 ## Accessing Admin Portal
 Once you are on the Landing Page of the website scroll to the bottom where you will see a Login button. Click this button to proceed.
 
